@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    
+    <!-- Frog body -->
+    <path
+        android:fillColor="#7CFC00"
+        android:pathData="M24,6 C13,6 5,14 5,24 C5,34 13,42 24,42 C35,42 43,34 43,24 C43,14 35,6 24,6Z"/>
+    
+    <!-- Eyes -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeWidth="1"
+        android:strokeColor="#000000"
+        android:pathData="M18,14 A4,4,0,1,1,18,22 A4,4,0,1,1,18,14 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeWidth="1"
+        android:strokeColor="#000000"
+        android:pathData="M30,14 A4,4,0,1,1,30,22 A4,4,0,1,1,30,14 Z"/>
+    
+    <!-- Pupils -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M18,16 A2,2,0,1,1,18,20 A2,2,0,1,1,18,16 Z"/>
+    <path
+        android:fillColor="#000000"
+        android:pathData="M30,16 A2,2,0,1,1,30,20 A2,2,0,1,1,30,16 Z"/>
+    
+    <!-- Smile -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M20,24 Q24,28 28,24"/>
+</vector>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Frog Connect 2</string>
+    
+    <!-- Level Info -->
+    <string name="level_title">Level %d</string>
+    <string name="frogs_to_save">%d frogs to save</string>
+    <string name="progress_percentage">Progress: %s%%</string>
+    
+    <!-- Controls -->
+    <string name="tap_frog_hint">Tap a frog to move it</string>
+    <string name="hammer_button">Hammer</string>
+    <string name="clock_button">Clock</string>
+    <string name="ghost_button">Ghost</string>
+    
+    <!-- Dialog Messages -->
+    <string name="level_complete_title">Level Complete!</string>
+    <string name="level_complete_message">All baby frogs have reached their matching holes! 🐸</string>
+    <string name="next_level_button">Next Level</string>
+    
+    <!-- Game States -->
+    <string name="game_won">You Won! 🎉</string>
+    <string name="level_failed">Time\'s Up!</string>
+    
+    <!-- Tutorial/Help -->
+    <string name="help_title">How to Play</string>
+    <string name="help_mission">Guide mama frogs and their baby children to safety holes!</string>
+    <string name="help_colors">Each baby frog must reach a hole that matches its color.</string>
+    <string name="help_hammer">Use the hammer to break walls and create new paths.</string>
+    <string name="help_time">Manage your time wisely - don\'t let it run out!</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme -->
+    <style name="AppTheme" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">#7CFC00</item>
+        <item name="colorPrimaryVariant">#5CB800</item>
+        <item name="colorOnPrimary">#000000</item>
+        
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">#98FB98</item>
+        <item name="colorSecondaryVariant">#76C976</item>
+        <item name="colorOnSecondary">#000000</item>
+        
+        <!-- Background colors -->
+        <item name="android:colorBackground">#F5F5F5</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#1C1B1F</item>
+        
+        <!-- Error colors -->
+        <item name="colorError">#B3261E</item>
+        <item name="colorOnError">#FFFFFF</item>
+    </style>
+</resources>
